@@ -121,6 +121,10 @@ html.phone-root, html.phone-root body {
 
 #crew-frame { border: 0; display: block; width: 100%; height: 100%; background: var(--screen); }
 .tab-panel[data-tab="crew"] { overflow: hidden; }
+/* The demo Reset button floats in the top-left corner on every tab. The Grok and Crew
+   tabs start with content in that corner, so they keep the strip under it free. */
+.tab-panel[data-tab="grok"],
+.tab-panel[data-tab="crew"] { padding-top: 44px; }
 
 .tabbar {
   flex: none;

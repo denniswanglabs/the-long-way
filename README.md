@@ -4,6 +4,10 @@ We built an Uber that takes longer to get you home. On purpose.
 
 The Long Way is our take on Uber for scenic routes. Kevin (YunJong) Na, Bo-Yi (Bowie) Yeh and Dennis Wang built it at the UMich AIET × SpaceX Super Intelligence Grokathon (November 30 to December 2, 2026). An AI agent, Grok Bot, considers your mood, the weather, the daylight and road conditions to find you a scenic route, then coordinates the ride with your driver.
 
+![A practice ride on the stage page: the rider app, what Grok Bot did, and the crew app. The rider took the long way Grok suggested, and Grok sent Maya.](docs/ride.png)
+
+*A practice ride on the stage page: the rider app (left), what Grok Bot did (middle), and the crew app (right). The rider took the long way that Grok suggested, and Grok sent Maya, a driver who matches the way the rider wants to ride. The pictures in this README come from practice mode, so Grok is the pretend one and the map is the plain drawing you get without a Google key.*
+
 Demo video: https://www.youtube.com/watch?v=pcOiIX1yVbM
 
 ## Try it without any keys
@@ -30,6 +34,10 @@ Without a Google Maps key the map is a plain drawing. To see Google Maps and Str
 3. The app calculates and checks the routes, minutes and prices. The rider chooses.
 4. The dispatch routine weighs the live roster, picks a driver and a pickup time, and writes the driver's brief. The crew board and the driver's phone update.
 
+<img src="docs/routes.png" width="600" alt="Grok's plan for the ride: what it looked up, the three routes it sent and the long way it suggests, next to the rider app's list of routes.">
+
+*Steps 2 and 3 in the practice ride: what Grok looked up, the long way it suggests, and the routes the rider chooses from.*
+
 The rule behind it, from `bot/standing.txt`: the app calculates and checks, Grok judges, the rider chooses. If a rider says they don't feel safe, the app accepts only the direct drive, marked urgent.
 
 A webhook answer of 200 only means a Grok run started. Grok answers later by POSTing to a one-time callback address, and the app checks that answer before it shows anything.
@@ -54,6 +62,10 @@ When a driver starts the ride, the car on the rider's map runs the route once in
 ## On a phone
 
 `python3 launch.py --phone` (also with `--practice`) serves the rider app at `https://<tailscale-name>` and the crew app at `https://<tailscale-name>:8443` through Tailscale Serve, which needs Tailscale with HTTPS certificates turned on. Open `https://<tailscale-name>/phone` on a phone in your tailnet, and add `https://<tailscale-name>/*` to the Google key. `python3 launch.py --phone-off` turns those two addresses off. The callback tunnel stays as it is.
+
+<img src="docs/phone.png" width="720" alt="The phone page during the same ride: the Rider, Grok and Crew tabs.">
+
+*The phone page during the same ride, one tab at a time: Rider, Grok and Crew.*
 
 ## Changing a routine
 
@@ -95,6 +107,7 @@ This runs both apps against a pretend Grok, with a temporary ledger, on free por
 | Routes, places and fares | `routing.py`, `places.py`, `plan.py`, `pricing.py`, `places.json`, `route.json` |
 | Pretend Grok, for practice and tests | `pretend.py` |
 | Starts everything | `launch.py` |
+| The pictures in this README | `docs/` |
 
 ## Photos
 
