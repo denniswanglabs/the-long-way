@@ -1,0 +1,92 @@
+{
+  "places": [
+    {
+      "id": "duderstadt",
+      "name": "Duderstadt",
+      "spoken": "the Dude",
+      "detail": "The glass building on North Campus.",
+      "lat": 42.29118,
+      "lng": -83.71577
+    },
+    {
+      "id": "eecs",
+      "name": "EECS",
+      "spoken": "EECS",
+      "detail": "The computer science building on North Campus.",
+      "lat": 42.29302,
+      "lng": -83.71635
+    },
+    {
+      "id": "pierpont",
+      "name": "Pierpont",
+      "spoken": "Pierpont",
+      "detail": "The commons on North Campus.",
+      "lat": 42.29112,
+      "lng": -83.7176
+    },
+    {
+      "id": "bursley",
+      "name": "Bursley",
+      "spoken": "Bursley",
+      "detail": "A residence hall on North Campus.",
+      "lat": 42.2938,
+      "lng": -83.71989
+    },
+    {
+      "id": "baits",
+      "name": "Baits",
+      "spoken": "Baits",
+      "detail": "A residence hall on North Campus.",
+      "lat": 42.29196,
+      "lng": -83.72335
+    },
+    {
+      "id": "arb",
+      "name": "The Arb",
+      "spoken": "the Arb",
+      "detail": "The Washington Heights gate. Only the trees show from the road.",
+      "lat": 42.28052,
+      "lng": -83.72841
+    },
+    {
+      "id": "gallup",
+      "name": "Gallup Park",
+      "spoken": "Gallup Park",
+      "detail": "The park road by the river.",
+      "lat": 42.27701,
+      "lng": -83.696858
+    },
+    {
+      "id": "union",
+      "name": "Union",
+      "spoken": "the Michigan Union",
+      "detail": "The front door on State Street.",
+      "lat": 42.27517,
+      "lng": -83.74151
+    },
+    {
+      "id": "law",
+      "name": "Law School",
+      "spoken": "the Law School",
+      "detail": "The law quad on State Street.",
+      "lat": 42.27367,
+      "lng": -83.74036
+    },
+    {
+      "id": "kerrytown",
+      "name": "Kerrytown",
+      "spoken": "Kerrytown",
+      "detail": "The market at Detroit Street.",
+      "lat": 42.28421,
+      "lng": -83.74588
+    },
+    {
+      "id": "big-house",
+      "name": "Big House",
+      "spoken": "the Big House",
+      "detail": "Michigan Stadium.",
+      "lat": 42.26583,
+      "lng": -83.74783
+    }
+  ]
+}

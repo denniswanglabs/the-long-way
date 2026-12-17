@@ -1,0 +1,78 @@
+{
+  "intakeWebhook": {
+    "rideId": "string",
+    "callbackUrl": "string",
+    "noteUrl": "string",
+    "now": "string",
+    "date": "string",
+    "pickupName": "string",
+    "destinationName": "string",
+    "directMinutes": "number",
+    "spareMinutes": "number",
+    "mood": "text",
+    "talk": "text",
+    "note": "string",
+    "said": "object",
+    "riderKey": "string",
+    "riderName": "text",
+    "pastRides": "array",
+    "places": "array"
+  },
+  "intakeCallback": {
+    "rideId": "string",
+    "answer": "options",
+    "understood": "object",
+    "options": "array",
+    "recommend": "string",
+    "reason": "string",
+    "checked": "array",
+    "remembered": "text",
+    "urgent": "boolean"
+  },
+  "planAsk": {
+    "rideId": "string",
+    "answer": "ask",
+    "question": "string",
+    "replies": "array"
+  },
+  "dispatchWebhook": {
+    "rideId": "string",
+    "callbackUrl": "string",
+    "noteUrl": "string",
+    "now": "string",
+    "pickupName": "string",
+    "destinationName": "string",
+    "option": "object",
+    "urgent": "boolean",
+    "mood": "text",
+    "talk": "text",
+    "note": "string",
+    "riderKey": "string",
+    "riderName": "text",
+    "checked": "array",
+    "roster": "array"
+  },
+  "rosterItem": {
+    "name": "string",
+    "talk": "string",
+    "shift": "free|busy|off",
+    "busyUntil": "string?",
+    "shiftEndsInMinutes": "number",
+    "waitingAt": "string",
+    "minutesAway": "number",
+    "ridesTonight": "number",
+    "car": "string",
+    "knows": "string",
+    "activeJob": "boolean",
+    "available": "boolean"
+  },
+  "dispatchCallback": {
+    "rideId": "string",
+    "answer": "assign|hold",
+    "driverName": "string?",
+    "pickupInMinutes": "number?",
+    "reason": "string",
+    "riderLine": "string?",
+    "driverBrief": "string?"
+  }
+}

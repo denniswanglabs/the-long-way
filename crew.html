@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Long Way crew</title>
+  <link rel="stylesheet" href="app.css">
+  <link rel="stylesheet" href="phone.css">
+</head>
+<body>
+  <main class="alone" id="shell">
+    <div class="seg phone-switch" id="phone-switch" hidden>
+      <button type="button" data-view="driver" aria-pressed="true">Driver</button>
+      <button type="button" data-view="office">Office</button>
+    </div>
+    <div class="driver-picks" id="driver-picks" hidden></div>
+    <div class="crew-row">
+      <div class="board">
+        <div class="board-head"><h1 class="t22">Jobs</h1><span class="t13 muted" id="job-count"></span></div>
+        <div class="jobs" id="jobs"></div>
+        <h2 class="t22">Drivers</h2>
+        <div class="jobs" id="drivers"></div>
+      </div>
+      <div class="phone crew-phone" aria-label="Driver phone">
+        <div class="screen" id="dscreen">
+          <div class="status"><time id="dclock"></time><span id="downer">Driver</span></div>
+          <div class="map" id="dmap"></div>
+          <div class="phone-body" id="dbody">
+            <div class="drive-row"><h2 class="t22" id="dtitle"></h2><span class="t15 muted" id="dmins"></span></div>
+            <p class="serif t22" id="dtime"></p>
+            <p class="t13 muted" id="dsub"></p>
+            <div id="dstrip"></div>
+            <div class="words" id="dwords">
+              <div class="words-top"><b>From the office</b><button class="card-speaker" id="office-speaker" type="button" aria-label="Speaker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h3l5-4v14l-5-4H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><path d="M16 9.5a3.5 3.5 0 0 1 0 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+              <p id="dbrief"></p>
+            </div>
+            <p class="t13" id="dmark"></p>
+            <p class="problem" id="derror" role="alert"></p>
+            <button class="btn block" id="dact" type="button">Accept the job</button>
+            <p class="pill assigned" id="ddone" hidden>Completed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="ui.js"></script>
+  <script src="crew.js"></script>
+</body>
+</html>
